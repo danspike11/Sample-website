@@ -1,0 +1,129 @@
+@import url(;https://fonts.googleleapis.com/css2?family=inter:weght@200;300;400;400;500;600;700&display=swap:'); 
+*{
+    padding: 0;
+margin: 0;
+box-sizing: border-box;
+}  
+:root{
+   --primary-color:var(--primary-color) #ff7613;
+--text-color:var(--text-color ) #727171;
+}
+html{
+    font-size: 10px;
+}
+body{
+    font-family: Inter, sens-serif;
+    background-color: rgb(0, 0, 0);
+color: #faf2f2;
+}
+a{
+    text-decoration: none;
+    color:white
+}
+.container{
+    max-width: 1000px;
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    padding: 5rem;
+    background-color: #070707;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+@media only screen and(max-width: 768px){
+.container{
+    width: 100%;
+grid-column: 1fr;
+padding: 3rem;
+gap: 7rem;
+}
+} 
+.profile{
+
+    grid-column: 1 / 1 ;
+    margin-bottom: 2rem;
+}   
+.title{
+color:var(--primary-color);
+font-weight: 700;
+font-size: 2rem;
+text-transform: uppercase;
+color: #ff7613;
+}
+.item_preTitle{
+    font-size: 1.4rem;
+    color:var(--text-color);
+    font-weight: 300;
+}
+.item_title{
+   font-size: 1.6rem;
+    color: white;
+    font-weight: 500;
+    margin: 0.8rem 0;
+}
+.item_subtitle{
+    font-size: 1.4rem;
+    color:var(--text-color);
+    font-weight: 400;
+}
+
+.profile-container{
+    display: flex;
+    gap: 2rem;
+
+} 
+.profile-profileImg{
+max-width: 250px;
+} 
+.profile_name_FirstName{
+color:white;
+font-size: 200;
+font-size:clamp(2rem,8vw,4rem);
+text-transform:uppercase;
+display: block;
+}
+.profile_name_LastName{
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: clamp(2.5rem, 15vw, 7rem)  ;
+    text-transform: uppercase;
+    display: block;
+}
+.profile_title{
+font-size: 1.5rem;
+font-weight: 400;
+text-transform: uppercase;
+color: #f86700;
+}
+@media only screen and(max-width: 768px){
+  .profile_container{
+    flex-direction: column;
+  }  
+}
+.skill_list{
+ margin-top: 1rem; 
+   margin-left: 2rem;
+   line-height: 2;
+}
+
+.ref_item{
+    margin-top: 2rem;
+}
+.ref_name{
+    font-size: 1.6rem;
+}
+.edu_item{
+margin-top: 2rem;
+}
+.certification_item{
+    margin-top: 2rem;
+}
+body{
+    background-color:rgb(3, 221, 255);
+}
+.interest_item{
+margin-top: 2rem;
+display: flex;
+align-items: center;
+
+}
